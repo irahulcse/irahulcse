@@ -43,7 +43,7 @@
 <a href="https://twitter.com/1rahulchandra1"><img height="29" src="https://github.com/sbis04/sbis04/raw/master/images/twitter_ic.png"></a>&nbsp;
 <a href="https://www.linkedin.com/in/rahul-chandra-a8371b11b/"><img height="29" src="https://github.com/sbis04/sbis04/raw/master/images/linkedin_ic.png"></a>&nbsp;
 <a href="https://wa.me/919217148892"><img height="29" src="https://github.com/sbis04/sbis04/raw/master/images/whatsapp_ic.png"></a>&nbsp;
-<a href="https://www.rahulchandrajha.com"><img height="29" src="https://img.shields.io/badge/🌐-Website-blue?style=flat"></a>
+<a href="https://www.rahulchandrajha.com"><img height="29" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f310.png"></a>
 </p>
   
 <div align="center">
