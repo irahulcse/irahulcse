@@ -13,9 +13,9 @@
 
 - 🎓 Completed my **Double Master's in Computer Science / Applied Computer Science** via a combined track at the **University of Stuttgart and SRH University Heidelberg**.
 
-- 🖥️💼 Previously worked **full-time** as a **Software Engineer at Intension GmbH** in Ostfildern, Germany, where I worked on different backend product/solutions, i.e., the Easycloak full-stack delegated administration platform, microservice design, token authorisation safety frameworks, and an automated Keycloak vulnerability scanner project integrated with the CI/CD pipeline for continuous monitoring of Keycloak's realm-level configuration.
+- 💼 Previously worked **full-time** as a **Software Engineer at Intension GmbH** in Ostfildern, Germany, where I worked on different backend product/solutions, i.e., the Easycloak full-stack delegated administration platform, microservice design, token authorisation safety frameworks, and an automated Keycloak vulnerability scanner project integrated with the CI/CD pipeline for continuous monitoring of Keycloak's realm-level configuration.
 
-- 💻🔬👨‍💻 Before that, gained extensive industry experience as a Full-Stack Working Student at **GroupM GmbH** in Düsseldorf, maintaining critical Angular-based Frontend and C# .NET Core Backend systems for 2.5 years.
+- 🔬 Before that, gained extensive industry experience as a Full-Stack Working Student at **GroupM GmbH** in Düsseldorf, maintaining critical Angular-based Frontend and C# .NET Core Backend systems for 2.5 years.
 
 - 🏢 Also shared an enriching academic and professional journey working as a Software Development Werkstudent with **Vitrum GmbH** in Berlin, and as a graduate Research Assistant within the **IPVS department** at the University of Stuttgart to hone my research and development skills.
 
